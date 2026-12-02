@@ -1,0 +1,13 @@
+/home/claude/repo/src/03_entrenar_alumno.py:14: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  return torch.stack([torch.from_numpy(np.asarray(Image.open(r).convert('RGB').resize((224,224),Image.BILINEAR))).permute(2,0,1) for r in rutas])
+{'epoca': 1, 'perdida_ent': 0.6418297876969227, 'perdida_val': 0.18899565107292599, 'exactitud_val': 0.9826388955116272, 'sens_tizon_tardio_val': 0.9921875, 'segundos': 92}
+{'epoca': 2, 'perdida_ent': 0.12940646938526829, 'perdida_val': 0.04839770889116658, 'exactitud_val': 0.9895833134651184, 'sens_tizon_tardio_val': 0.9765625, 'segundos': 179}
+{'epoca': 3, 'perdida_ent': 0.05049344810827002, 'perdida_val': 0.03243849612772465, 'exactitud_val': 0.9895833134651184, 'sens_tizon_tardio_val': 0.9765625, 'segundos': 269}
+{'epoca': 4, 'perdida_ent': 0.028344023880131995, 'perdida_val': 0.036281824525859624, 'exactitud_val': 0.9861111044883728, 'sens_tizon_tardio_val': 0.984375, 'segundos': 354}
+{'epoca': 5, 'perdida_ent': 0.025814407654312435, 'perdida_val': 0.019961241425739393, 'exactitud_val': 0.9930555820465088, 'sens_tizon_tardio_val': 1.0, 'segundos': 442}
+{'epoca': 6, 'perdida_ent': 0.01378414424352389, 'perdida_val': 0.02315980511614018, 'exactitud_val': 0.9895833134651184, 'sens_tizon_tardio_val': 0.984375, 'segundos': 528}
+{'epoca': 7, 'perdida_ent': 0.009240286522519193, 'perdida_val': 0.025308491532794304, 'exactitud_val': 0.9861111044883728, 'sens_tizon_tardio_val': 0.984375, 'segundos': 614}
+{'epoca': 8, 'perdida_ent': 0.007351169020493221, 'perdida_val': 0.043586658857141934, 'exactitud_val': 0.9826388955116272, 'sens_tizon_tardio_val': 0.9765625, 'segundos': 702}
+{'epoca': 9, 'perdida_ent': 0.01941511533300274, 'perdida_val': 0.027075808624633484, 'exactitud_val': 0.9861111044883728, 'sens_tizon_tardio_val': 0.984375, 'segundos': 792}
+{'epoca': 10, 'perdida_ent': 0.019727008913782585, 'perdida_val': 0.03799642984651857, 'exactitud_val': 0.9895833134651184, 'sens_tizon_tardio_val': 0.9921875, 'segundos': 884}
+PRUEBA 1.0 1.0

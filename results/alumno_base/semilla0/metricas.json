@@ -1,0 +1,15 @@
+{
+ "semilla": 0,
+ "epocas_ejecutadas": 6,
+ "exactitud_prueba": 0.9411764740943909,
+ "sensibilidad_tizon_tardio_prueba": 0.9905660377358491,
+ "perdida_prueba": 0.20317218467301013,
+ "segundos_totales": 564,
+ "entorno": {
+  "python": "3.13.18",
+  "torch": "2.15.0+cpu",
+  "torchvision": "0.29.2+cpu",
+  "cpu_hilos": 2,
+  "maquina": "Linux-6.18.44-fc-v1098-x86_64-with-glibc2.39"
+ }
+}

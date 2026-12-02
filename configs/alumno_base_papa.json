@@ -1,0 +1,12 @@
+{
+ "descripcion": "Alumno de referencia sin destilación (MobileNetV2) sobre PlantVillage de papa. Resultado preliminar de laboratorio; no sustituye al conjunto de campo.",
+ "datos": {"fuente": "mohanty/PlantVillage (Hugging Face), configuración color, solo papa",
+           "clases": ["Potato___healthy","Potato___Early_blight","Potato___Late_blight"],
+           "particion_prueba": "división oficial del conjunto (agrupada por hoja), archivos splits/color_*.txt",
+           "particion_validacion": "StratifiedGroupKFold (6 pliegues, pliegue 0, semilla 0) sobre el entrenamiento oficial, agrupado por leaf_id"},
+ "modelo": {"arquitectura": "torchvision mobilenet_v2", "pesos": "IMAGENET1K_V2", "entrada": 224},
+ "entrenamiento": {"optimizador": "AdamW", "lr": 1e-4, "lote": 32, "epocas_max": 30,
+                   "parada_temprana": {"paciencia": 5, "criterio": "sensibilidad del tizón tardío en validación; desempate por exactitud y luego por menor pérdida"},
+                   "aumento": ["giro horizontal","giro vertical","rotación ±20°","brillo ±0,2","contraste ±0,2"],
+                   "semillas": [0,1,2], "hilos_cpu": 2}
+}

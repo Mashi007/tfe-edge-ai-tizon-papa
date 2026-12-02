@@ -1,0 +1,33 @@
+/home/claude/repo/src/03_entrenar_alumno.py:15: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  return torch.stack([torch.from_numpy(np.asarray(Image.open(r).convert('RGB').resize((224,224),Image.BILINEAR))).permute(2,0,1) for r in rutas])
+{'epoca': 1, 'perdida_ent': 0.574524999817432, 'perdida_val': 0.17818849285443625, 'exactitud_val': 0.9583333134651184, 'sens_tizon_tardio_val': 1.0, 'segundos': 96}
+{'epoca': 2, 'perdida_ent': 0.12932539445178284, 'perdida_val': 0.0644523153702418, 'exactitud_val': 0.9826388955116272, 'sens_tizon_tardio_val': 0.9609375, 'segundos': 182}
+{'epoca': 3, 'perdida_ent': 0.0449517544626531, 'perdida_val': 0.037210602313280106, 'exactitud_val': 0.9895833134651184, 'sens_tizon_tardio_val': 0.984375, 'segundos': 272}
+{'epoca': 4, 'perdida_ent': 0.04024682731177267, 'perdida_val': 0.03096608833099405, 'exactitud_val': 0.9895833134651184, 'sens_tizon_tardio_val': 0.9765625, 'segundos': 354}
+{'epoca': 5, 'perdida_ent': 0.01768691462171341, 'perdida_val': 0.025120264643596277, 'exactitud_val': 0.9895833134651184, 'sens_tizon_tardio_val': 0.9765625, 'segundos': 441}
+{'epoca': 6, 'perdida_ent': 0.023813269625916993, 'perdida_val': 0.0484316428968062, 'exactitud_val': 0.9756944179534912, 'sens_tizon_tardio_val': 0.9453125, 'segundos': 526}
+{'epoca': 7, 'perdida_ent': 0.021024454184370475, 'perdida_val': 0.011915756441238854, 'exactitud_val': 0.9965277910232544, 'sens_tizon_tardio_val': 0.9921875, 'segundos': 608}
+{'epoca': 8, 'perdida_ent': 0.009019134921222432, 'perdida_val': 0.011152266886913113, 'exactitud_val': 0.9965277910232544, 'sens_tizon_tardio_val': 0.9921875, 'segundos': 690}
+{'epoca': 9, 'perdida_ent': 0.010291193177131164, 'perdida_val': 0.014642675614191426, 'exactitud_val': 0.9965277910232544, 'sens_tizon_tardio_val': 0.9921875, 'segundos': 775}
+{'epoca': 10, 'perdida_ent': 0.015039171144952844, 'perdida_val': 0.011489832127052877, 'exactitud_val': 0.9965277910232544, 'sens_tizon_tardio_val': 0.9921875, 'segundos': 863}
+{'epoca': 11, 'perdida_ent': 0.013691271540132551, 'perdida_val': 0.018357539290769234, 'exactitud_val': 0.9930555820465088, 'sens_tizon_tardio_val': 0.984375, 'segundos': 949}
+{'epoca': 12, 'perdida_ent': 0.008021017414317029, 'perdida_val': 0.01647640301639007, 'exactitud_val': 0.9965277910232544, 'sens_tizon_tardio_val': 0.9921875, 'segundos': 1034}
+{'epoca': 13, 'perdida_ent': 0.00972541419465033, 'perdida_val': 0.008808104269620445, 'exactitud_val': 0.9965277910232544, 'sens_tizon_tardio_val': 0.9921875, 'segundos': 1113}
+{'epoca': 14, 'perdida_ent': 0.003779508455177944, 'perdida_val': 0.008057919460245304, 'exactitud_val': 0.9965277910232544, 'sens_tizon_tardio_val': 0.9921875, 'segundos': 1196}
+{'epoca': 15, 'perdida_ent': 0.0034678479357820664, 'perdida_val': 0.00811063991083453, 'exactitud_val': 0.9965277910232544, 'sens_tizon_tardio_val': 0.9921875, 'segundos': 1277}
+{'epoca': 16, 'perdida_ent': 0.003725401624633277, 'perdida_val': 0.010711343894298706, 'exactitud_val': 0.9965277910232544, 'sens_tizon_tardio_val': 0.9921875, 'segundos': 1357}
+{'epoca': 17, 'perdida_ent': 0.0011044564117929636, 'perdida_val': 0.008168318729278527, 'exactitud_val': 0.9965277910232544, 'sens_tizon_tardio_val': 0.9921875, 'segundos': 1440}
+{'epoca': 18, 'perdida_ent': 0.0017105181780592306, 'perdida_val': 0.003820749232545495, 'exactitud_val': 1.0, 'sens_tizon_tardio_val': 1.0, 'segundos': 1524}
+{'epoca': 19, 'perdida_ent': 0.0021061601573266913, 'perdida_val': 0.004251446109265089, 'exactitud_val': 0.9965277910232544, 'sens_tizon_tardio_val': 0.9921875, 'segundos': 1613}
+{'epoca': 20, 'perdida_ent': 0.006222219998788768, 'perdida_val': 0.015390417098792063, 'exactitud_val': 0.9965277910232544, 'sens_tizon_tardio_val': 0.9921875, 'segundos': 1701}
+{'epoca': 21, 'perdida_ent': 0.024957091755295452, 'perdida_val': 0.00905997958034277, 'exactitud_val': 0.9930555820465088, 'sens_tizon_tardio_val': 0.984375, 'segundos': 1786}
+{'epoca': 22, 'perdida_ent': 0.002506269459440296, 'perdida_val': 0.003913929627742618, 'exactitud_val': 1.0, 'sens_tizon_tardio_val': 1.0, 'segundos': 1875}
+{'epoca': 23, 'perdida_ent': 0.0027938239473864973, 'perdida_val': 0.003761629386442817, 'exactitud_val': 1.0, 'sens_tizon_tardio_val': 1.0, 'segundos': 1957}
+{'epoca': 24, 'perdida_ent': 0.0027425846108106782, 'perdida_val': 0.002394202032721498, 'exactitud_val': 1.0, 'sens_tizon_tardio_val': 1.0, 'segundos': 2037}
+{'epoca': 25, 'perdida_ent': 0.002583888771323724, 'perdida_val': 0.002980149568530679, 'exactitud_val': 1.0, 'sens_tizon_tardio_val': 1.0, 'segundos': 2120}
+{'epoca': 26, 'perdida_ent': 0.0013230955044903601, 'perdida_val': 0.0017332730219802922, 'exactitud_val': 1.0, 'sens_tizon_tardio_val': 1.0, 'segundos': 2203}
+{'epoca': 27, 'perdida_ent': 0.001282423331070362, 'perdida_val': 0.002230898710776172, 'exactitud_val': 1.0, 'sens_tizon_tardio_val': 1.0, 'segundos': 2288}
+{'epoca': 28, 'perdida_ent': 0.0011135434268109336, 'perdida_val': 0.0015421155678470517, 'exactitud_val': 1.0, 'sens_tizon_tardio_val': 1.0, 'segundos': 2368}
+{'epoca': 29, 'perdida_ent': 0.00142715492534055, 'perdida_val': 0.0046706371520283734, 'exactitud_val': 1.0, 'sens_tizon_tardio_val': 1.0, 'segundos': 2446}
+{'epoca': 30, 'perdida_ent': 0.0015612010050047888, 'perdida_val': 0.0022079235641285777, 'exactitud_val': 1.0, 'sens_tizon_tardio_val': 1.0, 'segundos': 2523}
+PRUEBA 1.0 1.0
